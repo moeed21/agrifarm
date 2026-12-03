@@ -17,7 +17,7 @@ A marketplace that connects farmers and buyers across Pakistan, with crop price 
 | Database | PostgreSQL |
 | Data analysis and forecasting | Pandas, NumPy |
 | Frontend | HTML, CSS, JavaScript |
-| External data | Live weather API |
+| External data | Meteo Weather API |
 
 ## Getting started
 
